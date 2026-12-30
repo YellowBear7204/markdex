@@ -7,11 +7,13 @@
 
 ## 받는 법
 
-1. 이 저장소의 [Releases](https://github.com/YellowBear7204/markdex/releases/latest)에서 `markdex_1.0.0.zip`을 받습니다.
+1. [markdex_1.0.0.zip](https://github.com/YellowBear7204/markdex/raw/main/markdex_1.0.0.zip)을 눌러 받습니다. (이 저장소의 파일 목록에 있는 같은 이름의 파일입니다.)
 2. 압축을 풀고 `markdex-1.0.0-setup.exe`를 실행합니다.
 3. Windows가 "Windows의 PC 보호" 창을 띄우면 **추가 정보**를 누른 뒤 **실행**을 누릅니다. 서명 인증서를 사지 않은 개인 앱이라 뜨는 창입니다.
 
 Windows 10과 11(64비트)에서 씁니다. 화면을 그리는 데 Microsoft Edge WebView2가 필요하며, 없으면 설치할 때 함께 받습니다.
+
+파일 확인: `markdex-1.0.0-setup.exe`의 SHA-256은 `6622ef331f474498a055f149c85f18b1ee9b6d63470a466c0414dc18864b043d`입니다.
 
 ## 처음 켰을 때
 
