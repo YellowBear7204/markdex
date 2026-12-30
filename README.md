@@ -7,7 +7,7 @@
 
 ## 받는 법
 
-1. 이 저장소의 **Releases**에서 `마크도감_1.0.0.zip`을 받습니다.
+1. 이 저장소의 [Releases](https://github.com/YellowBear7204/markdex/releases/latest)에서 `markdex_1.0.0.zip`을 받습니다.
 2. 압축을 풀고 `markdex-1.0.0-setup.exe`를 실행합니다.
 3. Windows가 "Windows의 PC 보호" 창을 띄우면 **추가 정보**를 누른 뒤 **실행**을 누릅니다. 서명 인증서를 사지 않은 개인 앱이라 뜨는 창입니다.
 
